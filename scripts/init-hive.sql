@@ -1,0 +1,2 @@
+-- Hive metastore database is created by Postgres environment variables.
+-- This file is intentionally light for first-run stability.
